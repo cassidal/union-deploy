@@ -1,0 +1,10 @@
+apiVersion: union/v1
+kind: BackupDestination
+metadata:
+  id: backup-b
+spec:
+  url: https://backup-b.example.com:8443/vault
+  caCertSecret: backup-b-ca
+  usernameSecret: backup-b-user
+  passwordSecret: backup-b-password
+  repositoryKeySecret: backup-b-key

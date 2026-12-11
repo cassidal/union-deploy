@@ -1,0 +1,468 @@
+{
+  "formatVersion": 1,
+  "environment": {
+    "provider": "Lima/VZ",
+    "os": "Ubuntu 26.04",
+    "architecture": "arm64",
+    "independentGuestDisks": true,
+    "sharedPhysicalHost": true,
+    "imageSHA256": "2ad6ef5430ff0cd53fbd490e56e83294587412c9caae3310095b3a37fe7736c2",
+    "lima": "limactl version 2.1.0",
+    "bundleSHA256": "db5d72691418e6ae00c0d5b80156d1ade43c9692a3fd420c5428d78b847b4c24",
+    "nodes": [
+      {
+        "node": "a",
+        "osRelease": "ubuntu 26.04",
+        "guestDiskInode": 92013900,
+        "docker": {
+          "Platform": {
+            "Name": "Docker Engine - Community"
+          },
+          "Version": "29.9.2",
+          "ApiVersion": "1.56",
+          "MinAPIVersion": "1.40",
+          "Os": "linux",
+          "Arch": "arm64",
+          "Components": [
+            {
+              "Name": "Engine",
+              "Version": "29.9.2",
+              "Details": {
+                "ApiVersion": "1.56",
+                "Arch": "arm64",
+                "BuildTime": "Tue Oct 20 18:44:33 2026",
+                "Experimental": "false",
+                "GitCommit": "0367cbe",
+                "GoVersion": "go1.26.10",
+                "KernelVersion": "7.0.0-44-generic",
+                "MinAPIVersion": "1.40",
+                "Module": "github.com/moby/moby/v2",
+                "ModuleVersion": "v2.0.0+unknown",
+                "Os": "linux"
+              }
+            },
+            {
+              "Name": "containerd",
+              "Version": "v2.4.2",
+              "Details": {
+                "GitCommit": "b7a25261e029d68978bbf290df0a62fc819b3c51"
+              }
+            },
+            {
+              "Name": "runc",
+              "Version": "1.5.3",
+              "Details": {
+                "GitCommit": "v1.5.3-0-g46365c62"
+              }
+            },
+            {
+              "Name": "docker-init",
+              "Version": "0.19.0",
+              "Details": {
+                "GitCommit": "de40ad0"
+              }
+            }
+          ],
+          "GitCommit": "0367cbe",
+          "GoVersion": "go1.26.10",
+          "KernelVersion": "7.0.0-44-generic",
+          "BuildTime": "2026-10-20T18:44:33.000000000+00:00"
+        },
+        "kernel": "7.0.0-44-generic",
+        "bootID": "ca4434e6-d0a9-435d-bb71-252ce026e1f2",
+        "rootFilesystem": "/dev/vda1 3c57d068-d3b1-4bda-9ad4-574aadedaf35 ext4"
+      },
+      {
+        "node": "b",
+        "osRelease": "ubuntu 26.04",
+        "guestDiskInode": 92014057,
+        "docker": {
+          "Platform": {
+            "Name": "Docker Engine - Community"
+          },
+          "Version": "29.9.2",
+          "ApiVersion": "1.56",
+          "MinAPIVersion": "1.40",
+          "Os": "linux",
+          "Arch": "arm64",
+          "Components": [
+            {
+              "Name": "Engine",
+              "Version": "29.9.2",
+              "Details": {
+                "ApiVersion": "1.56",
+                "Arch": "arm64",
+                "BuildTime": "Tue Oct 20 18:44:33 2026",
+                "Experimental": "false",
+                "GitCommit": "0367cbe",
+                "GoVersion": "go1.26.10",
+                "KernelVersion": "7.0.0-44-generic",
+                "MinAPIVersion": "1.40",
+                "Module": "github.com/moby/moby/v2",
+                "ModuleVersion": "v2.0.0+unknown",
+                "Os": "linux"
+              }
+            },
+            {
+              "Name": "containerd",
+              "Version": "v2.4.2",
+              "Details": {
+                "GitCommit": "b7a25261e029d68978bbf290df0a62fc819b3c51"
+              }
+            },
+            {
+              "Name": "runc",
+              "Version": "1.5.3",
+              "Details": {
+                "GitCommit": "v1.5.3-0-g46365c62"
+              }
+            },
+            {
+              "Name": "docker-init",
+              "Version": "0.19.0",
+              "Details": {
+                "GitCommit": "de40ad0"
+              }
+            }
+          ],
+          "GitCommit": "0367cbe",
+          "GoVersion": "go1.26.10",
+          "KernelVersion": "7.0.0-44-generic",
+          "BuildTime": "2026-10-20T18:44:33.000000000+00:00"
+        },
+        "kernel": "7.0.0-44-generic",
+        "bootID": "58baba65-5a22-4283-8e0b-bf136aa9143f",
+        "rootFilesystem": "/dev/vda1 3c57d068-d3b1-4bda-9ad4-574aadedaf35 ext4"
+      },
+      {
+        "node": "c",
+        "osRelease": "ubuntu 26.04",
+        "guestDiskInode": 92019659,
+        "docker": {
+          "Platform": {
+            "Name": "Docker Engine - Community"
+          },
+          "Version": "29.9.2",
+          "ApiVersion": "1.56",
+          "MinAPIVersion": "1.40",
+          "Os": "linux",
+          "Arch": "arm64",
+          "Components": [
+            {
+              "Name": "Engine",
+              "Version": "29.9.2",
+              "Details": {
+                "ApiVersion": "1.56",
+                "Arch": "arm64",
+                "BuildTime": "Tue Oct 20 18:44:33 2026",
+                "Experimental": "false",
+                "GitCommit": "0367cbe",
+                "GoVersion": "go1.26.10",
+                "KernelVersion": "7.0.0-44-generic",
+                "MinAPIVersion": "1.40",
+                "Module": "github.com/moby/moby/v2",
+                "ModuleVersion": "v2.0.0+unknown",
+                "Os": "linux"
+              }
+            },
+            {
+              "Name": "containerd",
+              "Version": "v2.4.2",
+              "Details": {
+                "GitCommit": "b7a25261e029d68978bbf290df0a62fc819b3c51"
+              }
+            },
+            {
+              "Name": "runc",
+              "Version": "1.5.3",
+              "Details": {
+                "GitCommit": "v1.5.3-0-g46365c62"
+              }
+            },
+            {
+              "Name": "docker-init",
+              "Version": "0.19.0",
+              "Details": {
+                "GitCommit": "de40ad0"
+              }
+            }
+          ],
+          "GitCommit": "0367cbe",
+          "GoVersion": "go1.26.10",
+          "KernelVersion": "7.0.0-44-generic",
+          "BuildTime": "2026-10-20T18:44:33.000000000+00:00"
+        },
+        "kernel": "7.0.0-44-generic",
+        "bootID": "4ca37c2a-4b76-4e90-8330-d7cd222c17ba",
+        "rootFilesystem": "/dev/vda1 3c57d068-d3b1-4bda-9ad4-574aadedaf35 ext4"
+      }
+    ]
+  },
+  "checks": [
+    {
+      "name": "clean_install_and_first_backup",
+      "startedAt": "2026-12-07T17:57:51Z",
+      "status": "passed",
+      "seconds": 97.594,
+      "evidence": {
+        "destinations": [
+          "backup-b",
+          "backup-c"
+        ],
+        "data": "login_cipher_attachment",
+        "backupAndBothDeliveriesSeconds": 7.917,
+        "availabilityProbe": {
+          "sampleIntervalSeconds": 0.05,
+          "requestTimeoutSeconds": 0.5,
+          "samples": 143,
+          "observedOutageSeconds": [
+            0.6537705279999955
+          ],
+          "maxObservedOutageSeconds": 0.6537705279999955,
+          "notAnExactStopDuration": true
+        }
+      }
+    },
+    {
+      "name": "installer_checksum_and_state_preservation",
+      "startedAt": "2026-12-07T17:59:28Z",
+      "status": "passed",
+      "seconds": 1.24,
+      "evidence": {
+        "tamperedBundleRejectedBeforeInstallation": true,
+        "sameVersionReinstallPreservesOwnerGenerationAndVault": true
+      }
+    },
+    {
+      "name": "independent_B_C_application_restore",
+      "startedAt": "2026-12-07T17:59:29Z",
+      "status": "passed",
+      "seconds": 9.55,
+      "evidence": {
+        "b": {
+          "seconds": 4.722,
+          "loginCipherAttachment": true
+        },
+        "c": {
+          "seconds": 4.724,
+          "loginCipherAttachment": true
+        }
+      }
+    },
+    {
+      "name": "receiver_real_reboot",
+      "startedAt": "2026-12-07T17:59:39Z",
+      "status": "passed",
+      "seconds": 120.169,
+      "evidence": {
+        "bootChanged": true,
+        "repositoryHealthy": true
+      }
+    },
+    {
+      "name": "network_partition_independent_delivery_retry",
+      "startedAt": "2026-12-07T18:01:39Z",
+      "status": "passed",
+      "seconds": 44.193,
+      "evidence": {
+        "cIndependent": true,
+        "bAutomaticRetry": true
+      }
+    },
+    {
+      "name": "source_insufficient_disk_space",
+      "startedAt": "2026-12-07T18:02:23Z",
+      "status": "passed",
+      "seconds": 7.543,
+      "evidence": {
+        "stagingFilesystemBytes": 33554432,
+        "backupRejectedBeforeStop": true,
+        "activeDataPreserved": true
+      }
+    },
+    {
+      "name": "SIGKILL_during_stopped_copy",
+      "startedAt": "2026-12-07T18:02:31Z",
+      "status": "passed",
+      "seconds": 7.002,
+      "evidence": {
+        "action": "kill",
+        "stopConfirmed": true,
+        "incompleteCopyRemoved": true,
+        "applicationRecovered": true
+      }
+    },
+    {
+      "name": "host_reboot_during_stopped_copy",
+      "startedAt": "2026-12-07T18:02:38Z",
+      "status": "passed",
+      "seconds": 7.067,
+      "evidence": {
+        "action": "reboot",
+        "stopConfirmed": true,
+        "incompleteCopyRemoved": true,
+        "applicationRecovered": true
+      }
+    },
+    {
+      "name": "autonomous_schedule_both_receivers_down_staging_limit",
+      "startedAt": "2026-12-07T18:02:45Z",
+      "status": "passed",
+      "seconds": 172.258,
+      "evidence": {
+        "withoutControllerMutations": true,
+        "bothReceiversBlocked": true,
+        "stagingCopies": 2,
+        "undeliveredRetainedAfterRestart": true,
+        "automaticDeliveryRecovered": true
+      }
+    },
+    {
+      "name": "disaster_recovery_and_manual_cutover",
+      "startedAt": "2026-12-07T18:05:37Z",
+      "status": "passed",
+      "seconds": 109.856,
+      "evidence": {
+        "replacement": {
+          "node": "d",
+          "osRelease": "ubuntu 26.04",
+          "guestDiskInode": 92061415,
+          "docker": {
+            "Platform": {
+              "Name": "Docker Engine - Community"
+            },
+            "Version": "29.9.2",
+            "ApiVersion": "1.56",
+            "MinAPIVersion": "1.40",
+            "Os": "linux",
+            "Arch": "arm64",
+            "Components": [
+              {
+                "Name": "Engine",
+                "Version": "29.9.2",
+                "Details": {
+                  "ApiVersion": "1.56",
+                  "Arch": "arm64",
+                  "BuildTime": "Tue Oct 20 18:44:33 2026",
+                  "Experimental": "false",
+                  "GitCommit": "0367cbe",
+                  "GoVersion": "go1.26.10",
+                  "KernelVersion": "7.0.0-44-generic",
+                  "MinAPIVersion": "1.40",
+                  "Module": "github.com/moby/moby/v2",
+                  "ModuleVersion": "v2.0.0+unknown",
+                  "Os": "linux"
+                }
+              },
+              {
+                "Name": "containerd",
+                "Version": "v2.4.2",
+                "Details": {
+                  "GitCommit": "b7a25261e029d68978bbf290df0a62fc819b3c51"
+                }
+              },
+              {
+                "Name": "runc",
+                "Version": "1.5.3",
+                "Details": {
+                  "GitCommit": "v1.5.3-0-g46365c62"
+                }
+              },
+              {
+                "Name": "docker-init",
+                "Version": "0.19.0",
+                "Details": {
+                  "GitCommit": "de40ad0"
+                }
+              }
+            ],
+            "GitCommit": "0367cbe",
+            "GoVersion": "go1.26.10",
+            "KernelVersion": "7.0.0-44-generic",
+            "BuildTime": "2026-10-20T18:44:33.000000000+00:00"
+          },
+          "kernel": "7.0.0-44-generic",
+          "bootID": "acb1309f-f17f-4f11-8cd3-6be02bf10f45",
+          "rootFilesystem": "/dev/vda1 3c57d068-d3b1-4bda-9ad4-574aadedaf35 ext4"
+        },
+        "registryBlocked": true,
+        "oldAUnavailableDuringRestore": true,
+        "oldAReturnedFenced": true,
+        "recovery": {
+          "b": {
+            "restoreAndApplicationCheckSeconds": 5.71,
+            "imageID": "sha256:efb3cde962015fcc036b2ea625242248611943b27212ebf4392841fb30fad055",
+            "loginCipherAttachment": true
+          },
+          "c": {
+            "restoreAndApplicationCheckSeconds": 4.124,
+            "imageID": "sha256:efb3cde962015fcc036b2ea625242248611943b27212ebf4392841fb30fad055",
+            "loginCipherAttachment": true
+          }
+        },
+        "rtoIncludingCleanHostProvisionAndBothRestoreChecksSeconds": 96.865,
+        "manualServingInstance": "recovered-vault",
+        "publicHTTPS": "not_tested",
+        "timingNote": "Measured from source fencing through clean D provisioning and both restore checks."
+      }
+    }
+  ],
+  "releaseGate": "candidate_local_arm64_passed",
+  "remainingReleaseChecks": [
+    "native Ubuntu 26.04 amd64 VM/VPS acceptance",
+    "public DNS/HTTPS and external Bitwarden client",
+    "independent provider/power/network failure domains"
+  ],
+  "supplementaryChecks": {
+    "macOSArm64": [
+      "make check build linux linux-test-binaries",
+      "go test -race -count=1 ./..."
+    ],
+    "ubuntu2604Amd64Emulated": {
+      "userspace": "Ubuntu 26.04.1 LTS x86_64",
+      "testPackagesPassed": 22,
+      "doctorOSCheck": {
+        "name": "os",
+        "status": "ok",
+        "detail": "Ubuntu 26.04"
+      }
+    },
+    "ubuntu2604Arm64SeparateVM": {
+      "check-agent-lifecycle.py": [
+        "PASS: readiness, exclusive owner, SIGTERM, SIGKILL restart, private DB, missing-state refusal"
+      ],
+      "check-systemd.py": [
+        "PASS: systemd unit, readiness, exclusive owner, crash restart, graceful stop, future-schema refusal, cgroup child cleanup"
+      ],
+      "check-ssh.py": [
+        "PASS: real SSH, inventory, strict host keys, spaced key paths, admission, conflicts, discarded reply, SIGKILL restart, same operation, redacted status, stage11 fleet/text/JSON/host capacity"
+      ],
+      "check-docker.py": [
+        "PASS: isolated restore, login/cipher/attachment via exec, corrupt-copy rejection, SIGKILL candidate cleanup, production unchanged",
+        "PASS: three agents, encrypted B/C delivery, independent remote restores with login/cipher/attachment, repository recreation, append-only, bad TLS/auth, B outage and independent retry",
+        "PASS: recipient-encrypted kit, lost A/state.db, empty Docker with unreachable registry, independent B/C login/cipher/attachment recovery, exact retention/pins, stale-plan refusal, maintenance exclusion, append-only and space status",
+        "PASS: backup.run, real Vaultwarden cipher/attachment, manifest hashes, SQLite integrity, idempotency, interrupted-copy cleanup and resume",
+        "PASS: autonomous minute schedule, independent C delivery, retained undelivered staging at count limit, freshness warning, agent SIGKILL, automatic B retries and safe GC",
+        "PASS: digest pull, Vaultwarden account and cipher API, idempotent apply, agent SIGKILL, deleted-container repair, persistent data, suspend/resume, foreign container, missing-data refusal, Docker/agent restart"
+      ]
+    }
+  },
+  "priorAttempts": [
+    {
+      "suite": "VM",
+      "passedBeforeFailure": 6,
+      "scenario": "SIGKILL_during_stopped_copy",
+      "cause": "The SQLite watcher failed to open a new connection before injecting SIGKILL. A fresh run used a single read-only connection."
+    },
+    {
+      "suite": "Docker",
+      "scenario": "third backup delivery verification",
+      "cause": "The shared test directory in /tmp was on a 1.5 GiB tmpfs. Both deliveries reported remote_insufficient_space. Reproduced on a second disposable VM, then ran the suite in /var/tmp on the guest disk."
+    }
+  ],
+  "testedBinariesSHA256": {
+    "restic": "2fb45ac6f9071b6f20eb883953a188f9e7c7cb6bbe43c67a2e47ada4e85ee7f0",
+    "union": "123c81c158134893a8febd05c927dd9d3fd3ec196c8c93c90ed83048030011c8",
+    "union-agent": "b7ff18154a4068e6524ebcc3ce34762a39eef6ac4e3cc6df0fa8535ee4d42af4"
+  }
+}

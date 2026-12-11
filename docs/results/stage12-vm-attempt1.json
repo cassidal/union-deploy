@@ -1,0 +1,204 @@
+{
+  "formatVersion": 1,
+  "environment": {
+    "provider": "Lima/VZ",
+    "os": "Ubuntu 24.04",
+    "architecture": "arm64",
+    "independentGuestDisks": true,
+    "sharedPhysicalHost": true,
+    "lima": "limactl version 2.1.0",
+    "bundleSHA256": "701d7f47c6a459a5d338714b9b17ea4c35ae0c5399a4d724cc5bbda8e1c1da17",
+    "nodes": [
+      {
+        "node": "a",
+        "docker": {
+          "Platform": {
+            "Name": "Docker Engine - Community"
+          },
+          "Version": "29.9.2",
+          "ApiVersion": "1.56",
+          "MinAPIVersion": "1.40",
+          "Os": "linux",
+          "Arch": "arm64",
+          "Components": [
+            {
+              "Name": "Engine",
+              "Version": "29.9.2",
+              "Details": {
+                "ApiVersion": "1.56",
+                "Arch": "arm64",
+                "BuildTime": "Tue Oct 20 18:44:17 2026",
+                "Experimental": "false",
+                "GitCommit": "0367cbe",
+                "GoVersion": "go1.26.10",
+                "KernelVersion": "6.8.0-147-generic",
+                "MinAPIVersion": "1.40",
+                "Module": "github.com/moby/moby/v2",
+                "ModuleVersion": "v2.0.0+unknown",
+                "Os": "linux"
+              }
+            },
+            {
+              "Name": "containerd",
+              "Version": "v2.4.2",
+              "Details": {
+                "GitCommit": "b7a25261e029d68978bbf290df0a62fc819b3c51"
+              }
+            },
+            {
+              "Name": "runc",
+              "Version": "1.5.2",
+              "Details": {
+                "GitCommit": "v1.5.2-0-g29dd3dc2"
+              }
+            },
+            {
+              "Name": "docker-init",
+              "Version": "0.19.0",
+              "Details": {
+                "GitCommit": "de40ad0"
+              }
+            }
+          ],
+          "GitCommit": "0367cbe",
+          "GoVersion": "go1.26.10",
+          "KernelVersion": "6.8.0-147-generic",
+          "BuildTime": "2026-10-20T18:44:17.000000000+00:00"
+        },
+        "kernel": "6.8.0-147-generic",
+        "bootID": "780c1d29-1f91-47a8-8631-8ac162cb82f9",
+        "rootFilesystem": "/dev/vda1 8171490c-15db-4aa1-91d7-5e1f60e8dae6 ext4"
+      },
+      {
+        "node": "b",
+        "docker": {
+          "Platform": {
+            "Name": "Docker Engine - Community"
+          },
+          "Version": "29.9.2",
+          "ApiVersion": "1.56",
+          "MinAPIVersion": "1.40",
+          "Os": "linux",
+          "Arch": "arm64",
+          "Components": [
+            {
+              "Name": "Engine",
+              "Version": "29.9.2",
+              "Details": {
+                "ApiVersion": "1.56",
+                "Arch": "arm64",
+                "BuildTime": "Tue Oct 20 18:44:17 2026",
+                "Experimental": "false",
+                "GitCommit": "0367cbe",
+                "GoVersion": "go1.26.10",
+                "KernelVersion": "6.8.0-147-generic",
+                "MinAPIVersion": "1.40",
+                "Module": "github.com/moby/moby/v2",
+                "ModuleVersion": "v2.0.0+unknown",
+                "Os": "linux"
+              }
+            },
+            {
+              "Name": "containerd",
+              "Version": "v2.4.2",
+              "Details": {
+                "GitCommit": "b7a25261e029d68978bbf290df0a62fc819b3c51"
+              }
+            },
+            {
+              "Name": "runc",
+              "Version": "1.5.2",
+              "Details": {
+                "GitCommit": "v1.5.2-0-g29dd3dc2"
+              }
+            },
+            {
+              "Name": "docker-init",
+              "Version": "0.19.0",
+              "Details": {
+                "GitCommit": "de40ad0"
+              }
+            }
+          ],
+          "GitCommit": "0367cbe",
+          "GoVersion": "go1.26.10",
+          "KernelVersion": "6.8.0-147-generic",
+          "BuildTime": "2026-10-20T18:44:17.000000000+00:00"
+        },
+        "kernel": "6.8.0-147-generic",
+        "bootID": "d209863d-773a-4f8f-9069-9dcdcb5a5e8e",
+        "rootFilesystem": "/dev/vda1 8171490c-15db-4aa1-91d7-5e1f60e8dae6 ext4"
+      },
+      {
+        "node": "c",
+        "docker": {
+          "Platform": {
+            "Name": "Docker Engine - Community"
+          },
+          "Version": "29.9.2",
+          "ApiVersion": "1.56",
+          "MinAPIVersion": "1.40",
+          "Os": "linux",
+          "Arch": "arm64",
+          "Components": [
+            {
+              "Name": "Engine",
+              "Version": "29.9.2",
+              "Details": {
+                "ApiVersion": "1.56",
+                "Arch": "arm64",
+                "BuildTime": "Tue Oct 20 18:44:17 2026",
+                "Experimental": "false",
+                "GitCommit": "0367cbe",
+                "GoVersion": "go1.26.10",
+                "KernelVersion": "6.8.0-147-generic",
+                "MinAPIVersion": "1.40",
+                "Module": "github.com/moby/moby/v2",
+                "ModuleVersion": "v2.0.0+unknown",
+                "Os": "linux"
+              }
+            },
+            {
+              "Name": "containerd",
+              "Version": "v2.4.2",
+              "Details": {
+                "GitCommit": "b7a25261e029d68978bbf290df0a62fc819b3c51"
+              }
+            },
+            {
+              "Name": "runc",
+              "Version": "1.5.2",
+              "Details": {
+                "GitCommit": "v1.5.2-0-g29dd3dc2"
+              }
+            },
+            {
+              "Name": "docker-init",
+              "Version": "0.19.0",
+              "Details": {
+                "GitCommit": "de40ad0"
+              }
+            }
+          ],
+          "GitCommit": "0367cbe",
+          "GoVersion": "go1.26.10",
+          "KernelVersion": "6.8.0-147-generic",
+          "BuildTime": "2026-10-20T18:44:17.000000000+00:00"
+        },
+        "kernel": "6.8.0-147-generic",
+        "bootID": "bcb3d1c1-1fec-4829-89b2-e2d180d51b02",
+        "rootFilesystem": "/dev/vda1 8171490c-15db-4aa1-91d7-5e1f60e8dae6 ext4"
+      }
+    ]
+  },
+  "checks": [
+    {
+      "name": "clean_install_and_first_backup",
+      "startedAt": "2026-10-31T14:44:58Z",
+      "status": "failed",
+      "seconds": 88.386,
+      "errorType": "RuntimeError"
+    }
+  ],
+  "releaseGate": "not_evaluated"
+}

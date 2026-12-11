@@ -1,0 +1,82 @@
+{
+  "formatVersion": 1,
+  "completedAt": "2026-10-31T15:03:02Z",
+  "releaseStatus": "candidate",
+  "checks": {
+    "reproducibleArchive": true,
+    "fullChecksumInventory": true,
+    "pythonAndShellSyntax": true,
+    "finalArm64BinariesEqualVMTestedRC": true,
+    "finalBundleInstalledOnB": true,
+    "ownerAndGenerationPreserved": true,
+    "repositoryHealthy": true
+  },
+  "artifacts": {
+    "arm64": {
+      "file": "bin/releases/union-v1-linux-arm64.tar.gz",
+      "sha256": "a28ef1363d4b5742639ff2f3d4766c89c2fadfa63da2f810460b8428dc99efc5",
+      "manifest": {
+        "formatVersion": 1,
+        "releaseStatus": "candidate",
+        "os": "linux",
+        "architecture": "arm64",
+        "sourceSHA256": "de02c110a35f7c2466e62cef7fd8924a95a99213107a7dbcd0867a04d5b33fad",
+        "runtime": {
+          "dockerEngine": "29.9.2",
+          "dockerClientModule": "github.com/moby/moby/client",
+          "dockerClientVersion": "v0.6.2",
+          "dockerAPIModule": "github.com/moby/moby/api",
+          "dockerAPIModuleVersion": "v1.56.1",
+          "dockerAPI": "negotiate: server maximum >= 1.44, server minimum <= 1.56; client maximum 1.56",
+          "vaultwarden": "1.37.4",
+          "vaultwardenImage": "vaultwarden/server@sha256:efb3cde962015fcc036b2ea625242248611943b27212ebf4392841fb30fad055",
+          "restic": "0.19.1",
+          "restServer": "0.14.0",
+          "restServerImage": "restic/rest-server@sha256:d2aff06f47eb38637dff580c3e6bce4af98f386c396a25d32eb6727ec96214a5",
+          "restServerMode": "embedded pinned handler; private union-agent repository-server entrypoint"
+        },
+        "binarySHA256": {
+          "restic": "2fb45ac6f9071b6f20eb883953a188f9e7c7cb6bbe43c67a2e47ada4e85ee7f0",
+          "union": "6b2b9a81f714bf436ae867ee14703247836dfb778c6da75f709a581122095caa",
+          "union-agent": "5aa1cac004d63b2f97b2935e8789d48a0d95442420073b6f45e125cba5622bf6"
+        }
+      }
+    },
+    "amd64": {
+      "file": "bin/releases/union-v1-linux-amd64.tar.gz",
+      "sha256": "0da30eb8a85741e9e45b399b5a5b84336bcdb8ec0219e02e9fbe6e4f6e1ff7be",
+      "manifest": {
+        "formatVersion": 1,
+        "releaseStatus": "candidate",
+        "os": "linux",
+        "architecture": "amd64",
+        "sourceSHA256": "de02c110a35f7c2466e62cef7fd8924a95a99213107a7dbcd0867a04d5b33fad",
+        "runtime": {
+          "dockerEngine": "29.9.2",
+          "dockerClientModule": "github.com/moby/moby/client",
+          "dockerClientVersion": "v0.6.2",
+          "dockerAPIModule": "github.com/moby/moby/api",
+          "dockerAPIModuleVersion": "v1.56.1",
+          "dockerAPI": "negotiate: server maximum >= 1.44, server minimum <= 1.56; client maximum 1.56",
+          "vaultwarden": "1.37.4",
+          "vaultwardenImage": "vaultwarden/server@sha256:efb3cde962015fcc036b2ea625242248611943b27212ebf4392841fb30fad055",
+          "restic": "0.19.1",
+          "restServer": "0.14.0",
+          "restServerImage": "restic/rest-server@sha256:d2aff06f47eb38637dff580c3e6bce4af98f386c396a25d32eb6727ec96214a5",
+          "restServerMode": "embedded pinned handler; private union-agent repository-server entrypoint"
+        },
+        "binarySHA256": {
+          "restic": "20d4142678d0d95ec11a4759def1b73fd9190abc9ca19e4b62d067c0b387e639",
+          "union": "8a0e5342742d2c2f3e5e376c8cb525a2dfa8e680103cd9b456c3625b0b1655e7",
+          "union-agent": "22aa521c9683a7339812ca66c70445872e5e6590d0ad1394ef1f4a7dee785e9c"
+        }
+      }
+    }
+  },
+  "labFinalState": {
+    "a": "Stopped",
+    "b": "Stopped",
+    "c": "Stopped",
+    "d": "Stopped"
+  }
+}

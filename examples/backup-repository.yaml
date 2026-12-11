@@ -1,0 +1,11 @@
+apiVersion: union/v1
+kind: BackupRepository
+metadata:
+  id: vault
+spec:
+  listen: 0.0.0.0:8443
+  quotaBytes: 10737418240
+  appendOnly: true
+  tlsCertSecret: backup-tls-cert
+  tlsKeySecret: backup-tls-key
+  htpasswdSecret: backup-auth

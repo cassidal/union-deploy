@@ -1,0 +1,26 @@
+# Single-host Vaultwarden. No backup policy or secret references.
+# Linux Docker runtime starts this container; replace DOMAIN before public use.
+apiVersion: union/v1
+kind: Nepod
+metadata:
+  id: vault
+spec:
+  state: running
+  container:
+    image: vaultwarden/server@sha256:efb3cde962015fcc036b2ea625242248611943b27212ebf4392841fb30fad055
+    mounts:
+      - data: vault-data
+        target: /data
+    ports:
+      - hostIP: 127.0.0.1
+        hostPort: 8080
+        containerPort: 80
+    environment:
+      DOMAIN: https://vault.example.com
+      SIGNUPS_ALLOWED: "false"
+    healthcheck:
+      type: http
+      url: http://127.0.0.1:8080/alive
+      timeout: 5s
+  data:
+    - id: vault-data

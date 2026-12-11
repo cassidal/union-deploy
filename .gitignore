@@ -1,0 +1,29 @@
+# Local builds, caches and UI prototypes
+/bin/
+/.cache/
+/tmp/
+*.test
+coverage.out
+__pycache__/
+.DS_Store
+
+# Local configuration, SSH material and recovery exports
+.env
+.env.*
+!.env.example
+.ssh/
+hosts.json
+known_hosts
+id_rsa
+id_ed25519
+*.pem
+*.key
+private.json
+*-kit.json
+/offsite-recovery/
+
+# Agent state and service data
+/secrets/
+/state/
+state.db
+state.db-*

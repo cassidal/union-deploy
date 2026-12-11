@@ -1,0 +1,23 @@
+# Three independent copies are instantiated by scripts/check-vms.py.
+minimumLimaVersion: 2.0.0
+vmType: vz
+arch: aarch64
+images:
+- location: ${location}
+  arch: aarch64
+  digest: sha256:${digest}
+cpus: 2
+memory: 3GiB
+disk: 16GiB
+mounts: []
+containerd:
+  system: false
+  user: false
+networks:
+- lima: user-v2
+ssh:
+  loadDotSSHPubKeys: false
+  forwardAgent: false
+portForwards:
+- guestPortRange: [1, 65535]
+  ignore: true

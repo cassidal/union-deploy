@@ -1,0 +1,6 @@
+# Isolated Docker host for scripts/check-docker.py. Never mount a host socket.
+FROM docker.io/library/docker:29.9.2-dind@sha256:9e79b879b177fbd72c34376a3dd3d91747da5db49e1f560f76aea59561471977
+RUN apk add --no-cache python3 && touch /etc/union-agent-disposable-docker-host
+ENV DOCKER_TLS_CERTDIR=""
+ENTRYPOINT []
+CMD ["sleep", "infinity"]

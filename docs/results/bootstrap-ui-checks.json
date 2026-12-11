@@ -1,0 +1,18 @@
+{
+  "date": "2026-11-25",
+  "checks": {
+    "make_check_build": "passed",
+    "bootstrap_dashboard_cli_race": "passed on final source",
+    "javascript_syntax": "passed",
+    "browser_add_host_auto_install": "passed on isolated fixture",
+    "browser_failure_retry": "failed first attempt, completed second attempt, six steps visible",
+    "browser_reload_progress": "passed",
+    "dark_theme_forms_and_dashboard": "visually verified",
+    "dark_theme_persistence": "verified after page reload",
+    "existing_vps_status": "online in updated UI"
+  },
+  "limitations": [
+    "Fresh-host apt/systemd installation through the new runner was simulated; no new disposable amd64 VPS was provisioned during these checks.",
+    "Ubuntu 26.04 remains outside the full Ubuntu 24.04 release acceptance baseline."
+  ]
+}

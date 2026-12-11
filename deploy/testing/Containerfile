@@ -1,0 +1,10 @@
+# Disposable systemd integration host. No Docker socket or host state is mounted.
+ARG TEST_BASE_IMAGE=docker.io/library/ubuntu@sha256:78d4744ead1f5b19b04d0df558ab182a5300903900755e515b2ca4d10eb2044d
+FROM ${TEST_BASE_IMAGE}
+ARG AGENT_BINARY=bin/linux-amd64/union-agent
+RUN apt-get update && DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends systemd systemd-sysv python3 ca-certificates openssh-client openssh-server && rm -rf /var/lib/apt/lists/*
+RUN touch /etc/union-agent-disposable-test-host
+COPY ${AGENT_BINARY} /usr/local/bin/union-agent
+COPY deploy/systemd/union-agent.service /etc/systemd/system/union-agent.service
+STOPSIGNAL SIGRTMIN+3
+CMD ["/sbin/init"]

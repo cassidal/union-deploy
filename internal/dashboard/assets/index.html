@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Union Deploy — управление VPS</title>
+    <script src="/theme.js"></script>
+    <link rel="stylesheet" href="/style.css" />
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+  <svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <defs>
+      <symbol id="i-overview" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></symbol>
+      <symbol id="i-hosts" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="7" rx="2"/><rect x="3" y="14" width="18" height="7" rx="2"/><path d="M7 6.5h2m-2 11h2"/></symbol>
+      <symbol id="i-services" viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7zM3 7l9 5 9-5m-9 5v10"/></symbol>
+      <symbol id="i-backups" viewBox="0 0 24 24"><ellipse cx="12" cy="5.5" rx="8" ry="3.5"/><path d="M4 5.5v13c0 4.7 16 4.7 16 0v-13M4 12c0 4.7 16 4.7 16 0"/></symbol>
+      <symbol id="i-ops" viewBox="0 0 24 24"><path d="M3 12h4l3-7 4 14 3-7h4"/></symbol>
+      <symbol id="i-terminal" viewBox="0 0 24 24"><rect x="2.5" y="4" width="19" height="16" rx="3"/><path d="m7 9 3 3-3 3m6 0h4"/></symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+      <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+      <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 10 5-10 5L2 8zm-9 10 9 5 9-5M3 17l9 5 9-5"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4 10-10"/></symbol>
+      <symbol id="i-shield" viewBox="0 0 24 24"><path d="m12 2 8 3v6c0 5-4 8-8 11-4-3-8-6-8-11V5z"/><path d="m8 11 3 3 5-5"/></symbol>
+      <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+      <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+      <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+      <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+      <symbol id="i-route" viewBox="0 0 24 24"><rect x="8" y="2" width="8" height="6" rx="1.5"/><rect x="2" y="16" width="7" height="5" rx="1"/><rect x="15" y="16" width="7" height="5" rx="1"/><path d="M12 8v4m-7 4v-4h14v4"/></symbol>
+      <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h3"/></symbol>
+      <g id="blade"><path d="m4 24 48-22 48 22-48 23z" fill="#a6e2ff"/><path d="m4 24 48 23v12L4 36z" fill="#49a8e8"/><path d="m52 47 48-23v12L52 59z" fill="#197dbb"/><path d="m11 30 10 5m4 2 5 2" stroke="#154c76" stroke-width="2.6"/><path d="m86 34 7-3" stroke="#baf4ff" stroke-width="2.6"/></g>
+    </defs>
+  </svg>
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="#overview" aria-label="Union Deploy, обзор"><span class="logo"><i></i><i></i><i></i></span><strong>union<span>deploy</span></strong></a>
+    <div class="nav-caption">Рабочее пространство</div>
+    <nav id="nav" aria-label="Основная навигация">
+        <a class="nav" data-view="overview" href="#overview"><svg class="icon" aria-hidden="true"><use href="#i-overview"/></svg>Обзор</a>
+        <a class="nav" data-view="fleet" href="#fleet"><svg class="icon" aria-hidden="true"><use href="#i-hosts"/></svg>Серверы VPS</a>
+        <a class="nav" data-view="nepods" href="#nepods"><svg class="icon" aria-hidden="true"><use href="#i-services"/></svg>Сервисы</a>
+        <a class="nav" data-view="backups" href="#backups"><svg class="icon" aria-hidden="true"><use href="#i-backups"/></svg>Резервные копии</a>
+        <a class="nav" data-view="operations" href="#operations"><svg class="icon" aria-hidden="true"><use href="#i-ops"/></svg>Операции</a>
+      </nav>
+    <div class="local"><svg class="icon"><use href="#i-terminal"/></svg><div><b>Локальная консоль</b><small>Union Deploy</small></div></div>
+  </aside>
+  <button type="button" class="scrim" aria-label="Закрыть меню" hidden></button>
+    <main>
+      <header>
+        <button id="menu" class="theme-toggle" aria-label="Открыть меню" aria-controls="sidebar" aria-expanded="false"><svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg></button>
+        <div class="breadcrumb">
+          <span class="crumb-root">Рабочее пространство /</span>
+          <span id="fleet-crumb" hidden><a href="#fleet">Инфраструктура</a> / </span><span id="crumb">Обзор</span>
+        </div>
+        <div class="header-actions">
+          <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Переключить тему">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <g class="theme-sun">
+                <circle cx="12" cy="12" r="4"/>
+                <path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/>
+              </g>
+              <path class="theme-moon" d="M20.5 14.1A8.8 8.8 0 0 1 9.9 3.5a8.8 8.8 0 1 0 10.6 10.6Z"/>
+            </svg>
+          </button>
+          <span id="updated">Ещё не обновлено</span
+          ><button id="refresh" class="button subtle">↻ Обновить</button>
+        </div>
+      </header>
+      <div class="content">
+        <div class="page-title">
+          <div>
+            <h1 id="title">Обзор инфраструктуры</h1>
+            <p id="subtitle"></p>
+          </div>
+          <div class="toolbar">
+            <button class="button" id="import-resource" data-action="editRaw" hidden>Импорт конфигурации</button>
+            <button class="button primary" id="primary">+ Добавить VPS</button>
+          </div>
+        </div>
+        <div id="notice" class="notice" role="status" hidden></div>
+        <div id="stats" class="stats"></div>
+        <section id="view" aria-label="Содержимое"></section>
+      </div>
+    </main>
+    <dialog id="dialog" aria-labelledby="dialog-title">
+      <div class="dialog-head">
+        <div>
+          <div class="eyebrow" id="dialog-kicker">НАСТРОЙКА</div>
+          <h2 id="dialog-title"></h2>
+        </div>
+        <button class="icon-button" id="close-dialog" aria-label="Закрыть">
+          ×
+        </button>
+      </div>
+      <div id="dialog-body"></div>
+    </dialog>
+    <div id="toast" class="toast" role="status" hidden></div>
+  </body>
+</html>

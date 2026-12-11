@@ -1,0 +1,39 @@
+[Unit]
+Description=Union Deploy agent
+After=network.target docker.service
+StartLimitIntervalSec=60
+StartLimitBurst=5
+
+[Service]
+Type=exec
+User=root
+Group=root
+ExecStart=/usr/local/bin/union-agent serve --state-dir /var/lib/union-agent --shutdown-timeout 20s
+StateDirectory=union-agent
+StateDirectoryMode=0700
+RuntimeDirectory=union-agent
+RuntimeDirectoryMode=0700
+UMask=0077
+Restart=on-failure
+RestartSec=3s
+KillMode=control-group
+TimeoutStopSec=30s
+SendSIGKILL=yes
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=union-agent
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+# The agent does not implement systemd's memory-pressure event protocol.
+MemoryPressureWatch=no
+ReadWritePaths=/var/lib/union-agent /run/union-agent
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6
+LimitCORE=0
+
+[Install]
+WantedBy=multi-user.target

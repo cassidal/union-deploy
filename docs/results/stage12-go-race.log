@@ -1,0 +1,24 @@
+?   	uniondeploy/cmd/union	[no test files]
+?   	uniondeploy/cmd/union-agent	[no test files]
+ok  	uniondeploy/internal/agent	2.919s
+ok  	uniondeploy/internal/api	14.503s
+ok  	uniondeploy/internal/backup	3.126s
+ok  	uniondeploy/internal/cli	4.274s
+ok  	uniondeploy/internal/docker	5.057s
+ok  	uniondeploy/internal/doctor	4.481s
+ok  	uniondeploy/internal/executor	10.342s
+ok  	uniondeploy/internal/hostinfo	6.701s
+ok  	uniondeploy/internal/inventory	6.208s
+ok  	uniondeploy/internal/maintenance	22.845s
+ok  	uniondeploy/internal/nepod	69.602s
+?   	uniondeploy/internal/privatefs	[no test files]
+ok  	uniondeploy/internal/process	7.658s
+ok  	uniondeploy/internal/recovery	8.390s
+ok  	uniondeploy/internal/remote	26.895s
+ok  	uniondeploy/internal/repository	6.941s
+ok  	uniondeploy/internal/secrets	6.839s
+ok  	uniondeploy/internal/spec	5.972s
+?   	uniondeploy/internal/state	[no test files]
+ok  	uniondeploy/internal/store	21.612s
+ok  	uniondeploy/internal/transport	5.963s
+ok  	uniondeploy/internal/wire	5.155s

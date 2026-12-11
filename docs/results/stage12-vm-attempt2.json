@@ -1,0 +1,325 @@
+{
+  "formatVersion": 1,
+  "environment": {
+    "provider": "Lima/VZ",
+    "os": "Ubuntu 24.04",
+    "architecture": "arm64",
+    "independentGuestDisks": true,
+    "sharedPhysicalHost": true,
+    "lima": "limactl version 2.1.0",
+    "bundleSHA256": "701d7f47c6a459a5d338714b9b17ea4c35ae0c5399a4d724cc5bbda8e1c1da17",
+    "nodes": [
+      {
+        "node": "a",
+        "guestDiskInode": 86255509,
+        "docker": {
+          "Platform": {
+            "Name": "Docker Engine - Community"
+          },
+          "Version": "29.9.2",
+          "ApiVersion": "1.56",
+          "MinAPIVersion": "1.40",
+          "Os": "linux",
+          "Arch": "arm64",
+          "Components": [
+            {
+              "Name": "Engine",
+              "Version": "29.9.2",
+              "Details": {
+                "ApiVersion": "1.56",
+                "Arch": "arm64",
+                "BuildTime": "Tue Oct 20 18:44:17 2026",
+                "Experimental": "false",
+                "GitCommit": "0367cbe",
+                "GoVersion": "go1.26.10",
+                "KernelVersion": "6.8.0-147-generic",
+                "MinAPIVersion": "1.40",
+                "Module": "github.com/moby/moby/v2",
+                "ModuleVersion": "v2.0.0+unknown",
+                "Os": "linux"
+              }
+            },
+            {
+              "Name": "containerd",
+              "Version": "v2.4.2",
+              "Details": {
+                "GitCommit": "b7a25261e029d68978bbf290df0a62fc819b3c51"
+              }
+            },
+            {
+              "Name": "runc",
+              "Version": "1.5.2",
+              "Details": {
+                "GitCommit": "v1.5.2-0-g29dd3dc2"
+              }
+            },
+            {
+              "Name": "docker-init",
+              "Version": "0.19.0",
+              "Details": {
+                "GitCommit": "de40ad0"
+              }
+            }
+          ],
+          "GitCommit": "0367cbe",
+          "GoVersion": "go1.26.10",
+          "KernelVersion": "6.8.0-147-generic",
+          "BuildTime": "2026-10-20T18:44:17.000000000+00:00"
+        },
+        "kernel": "6.8.0-147-generic",
+        "bootID": "780c1d29-1f91-47a8-8631-8ac162cb82f9",
+        "rootFilesystem": "/dev/vda1 8171490c-15db-4aa1-91d7-5e1f60e8dae6 ext4"
+      },
+      {
+        "node": "b",
+        "guestDiskInode": 86255511,
+        "docker": {
+          "Platform": {
+            "Name": "Docker Engine - Community"
+          },
+          "Version": "29.9.2",
+          "ApiVersion": "1.56",
+          "MinAPIVersion": "1.40",
+          "Os": "linux",
+          "Arch": "arm64",
+          "Components": [
+            {
+              "Name": "Engine",
+              "Version": "29.9.2",
+              "Details": {
+                "ApiVersion": "1.56",
+                "Arch": "arm64",
+                "BuildTime": "Tue Oct 20 18:44:17 2026",
+                "Experimental": "false",
+                "GitCommit": "0367cbe",
+                "GoVersion": "go1.26.10",
+                "KernelVersion": "6.8.0-147-generic",
+                "MinAPIVersion": "1.40",
+                "Module": "github.com/moby/moby/v2",
+                "ModuleVersion": "v2.0.0+unknown",
+                "Os": "linux"
+              }
+            },
+            {
+              "Name": "containerd",
+              "Version": "v2.4.2",
+              "Details": {
+                "GitCommit": "b7a25261e029d68978bbf290df0a62fc819b3c51"
+              }
+            },
+            {
+              "Name": "runc",
+              "Version": "1.5.2",
+              "Details": {
+                "GitCommit": "v1.5.2-0-g29dd3dc2"
+              }
+            },
+            {
+              "Name": "docker-init",
+              "Version": "0.19.0",
+              "Details": {
+                "GitCommit": "de40ad0"
+              }
+            }
+          ],
+          "GitCommit": "0367cbe",
+          "GoVersion": "go1.26.10",
+          "KernelVersion": "6.8.0-147-generic",
+          "BuildTime": "2026-10-20T18:44:17.000000000+00:00"
+        },
+        "kernel": "6.8.0-147-generic",
+        "bootID": "d209863d-773a-4f8f-9069-9dcdcb5a5e8e",
+        "rootFilesystem": "/dev/vda1 8171490c-15db-4aa1-91d7-5e1f60e8dae6 ext4"
+      },
+      {
+        "node": "c",
+        "guestDiskInode": 86255508,
+        "docker": {
+          "Platform": {
+            "Name": "Docker Engine - Community"
+          },
+          "Version": "29.9.2",
+          "ApiVersion": "1.56",
+          "MinAPIVersion": "1.40",
+          "Os": "linux",
+          "Arch": "arm64",
+          "Components": [
+            {
+              "Name": "Engine",
+              "Version": "29.9.2",
+              "Details": {
+                "ApiVersion": "1.56",
+                "Arch": "arm64",
+                "BuildTime": "Tue Oct 20 18:44:17 2026",
+                "Experimental": "false",
+                "GitCommit": "0367cbe",
+                "GoVersion": "go1.26.10",
+                "KernelVersion": "6.8.0-147-generic",
+                "MinAPIVersion": "1.40",
+                "Module": "github.com/moby/moby/v2",
+                "ModuleVersion": "v2.0.0+unknown",
+                "Os": "linux"
+              }
+            },
+            {
+              "Name": "containerd",
+              "Version": "v2.4.2",
+              "Details": {
+                "GitCommit": "b7a25261e029d68978bbf290df0a62fc819b3c51"
+              }
+            },
+            {
+              "Name": "runc",
+              "Version": "1.5.2",
+              "Details": {
+                "GitCommit": "v1.5.2-0-g29dd3dc2"
+              }
+            },
+            {
+              "Name": "docker-init",
+              "Version": "0.19.0",
+              "Details": {
+                "GitCommit": "de40ad0"
+              }
+            }
+          ],
+          "GitCommit": "0367cbe",
+          "GoVersion": "go1.26.10",
+          "KernelVersion": "6.8.0-147-generic",
+          "BuildTime": "2026-10-20T18:44:17.000000000+00:00"
+        },
+        "kernel": "6.8.0-147-generic",
+        "bootID": "bcb3d1c1-1fec-4829-89b2-e2d180d51b02",
+        "rootFilesystem": "/dev/vda1 8171490c-15db-4aa1-91d7-5e1f60e8dae6 ext4"
+      }
+    ]
+  },
+  "checks": [
+    {
+      "name": "clean_install_and_first_backup",
+      "startedAt": "2026-10-31T14:48:37Z",
+      "status": "passed",
+      "seconds": 27.242,
+      "evidence": {
+        "destinations": [
+          "backup-b",
+          "backup-c"
+        ],
+        "data": "login_cipher_attachment",
+        "backupAndBothDeliveriesSeconds": 6.757,
+        "availabilityProbe": {
+          "sampleIntervalSeconds": 0.05,
+          "requestTimeoutSeconds": 0.5,
+          "samples": 131,
+          "observedOutageSeconds": [
+            0.15308279600003516
+          ],
+          "maxObservedOutageSeconds": 0.15308279600003516,
+          "notAnExactStopDuration": true
+        }
+      }
+    },
+    {
+      "name": "installer_checksum_and_state_preservation",
+      "startedAt": "2026-10-31T14:49:05Z",
+      "status": "passed",
+      "seconds": 1.039,
+      "evidence": {
+        "tamperedBundleRejectedBeforeInstallation": true,
+        "sameVersionReinstallPreservesOwnerGenerationAndVault": true
+      }
+    },
+    {
+      "name": "independent_B_C_application_restore",
+      "startedAt": "2026-10-31T14:49:06Z",
+      "status": "passed",
+      "seconds": 9.557,
+      "evidence": {
+        "b": {
+          "seconds": 4.715,
+          "loginCipherAttachment": true
+        },
+        "c": {
+          "seconds": 4.736,
+          "loginCipherAttachment": true
+        }
+      }
+    },
+    {
+      "name": "receiver_real_reboot",
+      "startedAt": "2026-10-31T14:49:15Z",
+      "status": "passed",
+      "seconds": 81.713,
+      "evidence": {
+        "bootChanged": true,
+        "repositoryHealthy": true
+      }
+    },
+    {
+      "name": "network_partition_independent_delivery_retry",
+      "startedAt": "2026-10-31T14:50:37Z",
+      "status": "passed",
+      "seconds": 42.933,
+      "evidence": {
+        "cIndependent": true,
+        "bAutomaticRetry": true
+      }
+    },
+    {
+      "name": "source_insufficient_disk_space",
+      "startedAt": "2026-10-31T14:51:20Z",
+      "status": "passed",
+      "seconds": 7.486,
+      "evidence": {
+        "stagingFilesystemBytes": 33554432,
+        "backupRejectedBeforeStop": true,
+        "activeDataPreserved": true
+      }
+    },
+    {
+      "name": "SIGKILL_during_stopped_copy",
+      "startedAt": "2026-10-31T14:51:27Z",
+      "status": "passed",
+      "seconds": 5.938,
+      "evidence": {
+        "action": "kill",
+        "stopConfirmed": true,
+        "incompleteCopyRemoved": true,
+        "applicationRecovered": true
+      }
+    },
+    {
+      "name": "host_reboot_during_stopped_copy",
+      "startedAt": "2026-10-31T14:51:33Z",
+      "status": "passed",
+      "seconds": 8.329,
+      "evidence": {
+        "action": "reboot",
+        "stopConfirmed": true,
+        "incompleteCopyRemoved": true,
+        "applicationRecovered": true
+      }
+    },
+    {
+      "name": "autonomous_schedule_both_receivers_down_staging_limit",
+      "startedAt": "2026-10-31T14:51:42Z",
+      "status": "passed",
+      "seconds": 171.955,
+      "evidence": {
+        "withoutControllerMutations": true,
+        "bothReceiversBlocked": true,
+        "stagingCopies": 2,
+        "undeliveredRetainedAfterRestart": true,
+        "automaticDeliveryRecovered": true
+      }
+    },
+    {
+      "name": "disaster_recovery_and_manual_cutover",
+      "startedAt": "2026-10-31T14:54:33Z",
+      "status": "failed",
+      "seconds": 9.127,
+      "errorType": "RuntimeError"
+    }
+  ],
+  "releaseGate": "not_evaluated"
+}

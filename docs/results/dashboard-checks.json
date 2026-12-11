@@ -1,0 +1,24 @@
+{
+  "scope": "local dashboard v1",
+  "checks": {
+    "makeCheckBuildLinux": "passed",
+    "raceDashboardCLIInventoryTransport": "passed",
+    "nodeSyntax": "passed",
+    "browserAddHostAndUnreachableSSH": "passed",
+    "browserVaultwardenFormAndDurableUnknownRequest": "passed",
+    "browserCurrentBuildNoConsoleErrors": "passed",
+    "responsive390pxNoHorizontalOverflow": "passed"
+  },
+  "limits": [
+    "No new production VPS or Docker deployment exercised through the browser.",
+    "Server integration uses the real Unix agent API and SQLite; SSH transport is shared with the existing CLI.",
+    "Provisioning agents, secrets and HTTPS remains outside UI."
+  ],
+  "sha256": {
+    "internal/dashboard/server.go": "1d4186213f35a8ef8f648a1e580d9e3ffb1c825b4d55424006dc6a7ca1892721",
+    "internal/dashboard/journal.go": "b12167aa75d9422c4117a0b95542d85fe9ac66a864612e2da95081b025b9ba5e",
+    "internal/dashboard/assets/app.js": "b08fadc17e13daa375c32bea28b6a051dbec2ff5ba9fe7c801bf79efa7a6478b",
+    "internal/dashboard/assets/style.css": "cf070d7b08340d337141a7baf9e5e9c4c9de055cce71620f2cf93a38fab6537a",
+    "internal/cli/ui.go": "18c86f2ec493d8389e0c639a0605058d3dfdb60cd57a027661b85d732f029882"
+  }
+}

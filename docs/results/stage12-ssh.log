@@ -1,0 +1,2 @@
+WARNING: image platform (linux/amd64) does not match the expected platform (linux/arm64)
+PASS: real SSH, inventory, strict host keys, spaced key paths, admission, conflicts, discarded reply, SIGKILL restart, same operation, redacted status, stage11 fleet/text/JSON/host capacity

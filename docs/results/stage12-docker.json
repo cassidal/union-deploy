@@ -1,0 +1,29 @@
+{
+  "formatVersion": 1,
+  "completedAt": "2026-10-31T14:48:18Z",
+  "command": "python3 scripts/check-docker.py /work/bin/linux-arm64 --manage-daemon --check-recovery --check-schedule",
+  "environment": {
+    "kind": "disposable Docker-in-Docker via Podman",
+    "architecture": "arm64",
+    "dockerEngine": "29.9.2",
+    "independentGuestKernels": false
+  },
+  "exitCode": 0,
+  "passed": [
+    "local restore with login/cipher/attachment; corrupt backup rejection; SIGKILL candidate cleanup",
+    "independent encrypted B/C deliveries and restores; receiver recreation; TLS/auth rejection; append-only",
+    "recipient-encrypted kit; A/state.db lost; empty separate Docker; registry unavailable; independent B/C application recovery",
+    "retention/pins; stale-plan refusal; maintenance exclusion; space status",
+    "stop-and-copy interruption cleanup and resume",
+    "autonomous schedule; B outage; independent C; retained undelivered staging at limit; SIGKILL; automatic retry and GC",
+    "container drift repair; persistent data; suspend/resume; foreign container safety; missing-data refusal; Docker restart"
+  ],
+  "sha256": {
+    "bin/linux-arm64/union": "6b2b9a81f714bf436ae867ee14703247836dfb778c6da75f709a581122095caa",
+    "bin/linux-arm64/union-agent": "5aa1cac004d63b2f97b2935e8789d48a0d95442420073b6f45e125cba5622bf6",
+    "bin/tools/restic-linux_arm64": "2fb45ac6f9071b6f20eb883953a188f9e7c7cb6bbe43c67a2e47ada4e85ee7f0",
+    "scripts/check-docker.py": "25ff6d97daccea1cd56c678463f1c4fa0638e64d7c2bdbce25657198f4544935",
+    "scripts/check-remote.py": "1a93c9d034d8a544f90069626b4462ec78aec4b00b0101091d4c8ccfc21433c7",
+    "scripts/check-recovery.py": "b259643793abcf85be75c406d1e8e36976c3fd479c6bf452bb2f4800afb0855a"
+  }
+}

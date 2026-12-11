@@ -1,0 +1,33 @@
+# Offline example. Secret and destination references must be provisioned before
+# deployment. This image index pins vaultwarden/server:1.37.4 (linux/amd64 included).
+apiVersion: union/v1
+kind: Nepod
+metadata:
+  id: vault
+spec:
+  state: running
+  container:
+    image: vaultwarden/server@sha256:efb3cde962015fcc036b2ea625242248611943b27212ebf4392841fb30fad055
+    mounts:
+      - data: vault-data
+        target: /data
+    ports:
+      - hostIP: 127.0.0.1
+        hostPort: 8080
+        containerPort: 80
+    environment:
+      DOMAIN: https://vault.example.com
+    secrets:
+      ADMIN_TOKEN: vault-admin-token
+    healthcheck:
+      type: http
+      url: http://127.0.0.1:8080/alive
+      timeout: 5s
+  data:
+    - id: vault-data
+  backup:
+    method: stop-and-copy
+    every: 30m
+    destinations:
+      - backup-b
+      - backup-c
